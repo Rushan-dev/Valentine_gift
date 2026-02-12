@@ -1,0 +1,47 @@
+.shine {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(
+    to right,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.8) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  transform: skewX(-20deg);
+  z-index: 20;
+  pointer-events: none;
+}
+
+/* Gold text with premium shining animation */
+.text-gold-shine {
+  background: linear-gradient(
+    110deg,
+    #b8860b 0%,
+    #d4af37 15%,
+    #f4e4a6 30%,
+    #d4af37 45%,
+    #b8860b 60%,
+    #d4af37 75%,
+    #f4e4a6 90%,
+    #d4af37 100%
+  );
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: gold-shine 3s ease-in-out infinite;
+}
+
+@keyframes gold-shine {
+  0%, 100% {
+    background-position: 100% 50%;
+    filter: drop-shadow(0 0 4px rgba(212, 175, 55, 0.5));
+  }
+  50% {
+    background-position: 0% 50%;
+    filter: drop-shadow(0 0 8px rgba(244, 228, 166, 0.8)) drop-shadow(0 0 4px rgba(212, 175, 55, 0.6));
+  }
+}
